@@ -1,0 +1,16 @@
+{
+  "name": "vision-mcp",
+  "version": "1.0.0",
+  "description": "多模型视觉桥接 MCP Server — 让 DeepSeek 等纯文本模型获得多模态能力",
+  "type": "module",
+  "main": "index.js",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@google/generative-ai": "^0.21.0",
+    "openai": "^4.70.0",
+    "chalk": "^5.3.0"
+  },
+  "scripts": {
+    "start": "node index.js"
+  }
+}

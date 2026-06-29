@@ -1,0 +1,6 @@
+node_modules/
+.vision-mcp-cache/
+*.log
+.DS_Store
+# 切勿提交包含真实 Key 的 config.json
+# 使用时应通过 .mcp.json 的 env 传入 Key

@@ -1,0 +1,107 @@
+{
+  "_说明": "Vision MCP 配置文件 — 修改后重启 Claude Code 生效。请勿提交含真实Key的此文件到公开仓库！",
+  "_文档": "详细文档见 README.md",
+
+  "version": "1.1.0",
+
+  "defaultProvider": "auto",
+
+  "cache": {
+    "enabled": true,
+    "dir": "~/.vision-mcp-cache",
+    "ttlDays": 7
+  },
+
+  "providers": {
+    "gemini": {
+      "enabled": false,
+      "model": "gemini-2.5-flash",
+      "apiKey": "",
+      "priority": 1,
+      "free": true,
+      "_note": "免费1500次/天。获取: https://aistudio.google.com/apikey。在 .mcp.json 的 env 中设置 GEMINI_API_KEY"
+    },
+    "siliconflow": {
+      "enabled": false,
+      "model": "Qwen/Qwen3-VL-32B-Instruct",
+      "apiKey": "",
+      "baseURL": "https://api.siliconflow.cn/v1",
+      "priority": 2,
+      "free": true,
+      "_note": "国内直连，注册送额度。获取: https://siliconflow.cn。设置 SILICONFLOW_API_KEY"
+    },
+    "zhipu": {
+      "enabled": false,
+      "model": "glm-4v-flash",
+      "apiKey": "",
+      "baseURL": "https://open.bigmodel.cn/api/paas/v4",
+      "priority": 3,
+      "free": true,
+      "_note": "永久免费！获取: https://open.bigmodel.cn。设置 ZHIPU_API_KEY"
+    },
+    "moonshot": {
+      "enabled": false,
+      "model": "moonshot-v1-8k-vision-preview",
+      "apiKey": "",
+      "baseURL": "https://api.moonshot.cn/v1",
+      "priority": 4,
+      "free": true,
+      "_note": "月之暗面Kimi。3RPM。获取: https://platform.moonshot.cn。设置 MOONSHOT_API_KEY"
+    },
+    "modelscope": {
+      "enabled": false,
+      "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+      "apiKey": "",
+      "baseURL": "https://api-inference.modelscope.cn/v1",
+      "priority": 5,
+      "free": true,
+      "_note": "235B顶级模型！2000次/天。需绑定阿里云账号。获取: https://modelscope.cn。设置 MODELSCOPE_API_KEY"
+    },
+    "internai": {
+      "enabled": false,
+      "model": "internvl3.5-latest",
+      "apiKey": "",
+      "baseURL": "https://chat.intern-ai.org.cn/api/v1",
+      "priority": 6,
+      "free": true,
+      "_note": "InternVL3.5-241B。10RPM，Key6个月有效。获取: https://chat.intern-ai.org.cn。设置 INTERN_AI_API_KEY"
+    },
+    "openai": {
+      "enabled": false,
+      "model": "gpt-4o",
+      "apiKey": "",
+      "baseURL": "https://api.openai.com/v1",
+      "priority": 7,
+      "free": false,
+      "_note": "付费，质量最高。设置 OPENAI_API_KEY"
+    },
+    "dashscope": {
+      "enabled": false,
+      "model": "qwen-vl-max",
+      "apiKey": "",
+      "baseURL": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "priority": 8,
+      "free": false,
+      "_note": "阿里百炼。设置 DASHSCOPE_API_KEY"
+    },
+    "custom": {
+      "enabled": false,
+      "model": "",
+      "apiKey": "",
+      "baseURL": "",
+      "priority": 9,
+      "free": false,
+      "_note": "自定义OpenAI兼容API。设置 CUSTOM_VISION_MODEL, CUSTOM_VISION_KEY, CUSTOM_VISION_BASE_URL"
+    }
+  },
+
+  "tools": {
+    "analyze_image": { "enabled": true, "maxSizeMB": 20 },
+    "compare_images": { "enabled": true, "maxSizeMB": 20 },
+    "ocr_text": { "enabled": true, "maxSizeMB": 20 },
+    "diagnose_error": { "enabled": true, "maxSizeMB": 15 },
+    "analyze_diagram": { "enabled": true, "maxSizeMB": 15 },
+    "analyze_ui": { "enabled": true, "maxSizeMB": 15 },
+    "check_vision": { "enabled": true }
+  }
+}
